@@ -1,0 +1,24 @@
+{
+  "name": "notion-pm",
+  "version": "1.0.0",
+  "description": "Full-featured project management CLI integrated with Notion",
+  "type": "module",
+  "bin": {
+    "pm": "./bin/pm.js"
+  },
+  "scripts": {
+    "start": "node bin/pm.js"
+  },
+  "dependencies": {
+    "@notionhq/client": "^5.9.0",
+    "chalk": "^5.6.2",
+    "commander": "^14.0.3",
+    "date-fns": "^4.1.0",
+    "dotenv": "^17.2.3",
+    "inquirer": "^13.3.0",
+    "ora": "^9.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
